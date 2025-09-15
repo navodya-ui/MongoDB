@@ -1,0 +1,197 @@
+[{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c2"
+  },
+  "mc_id": "C001",
+  "first_name": "Arjun",
+  "sir_name": "Perera",
+  "dob": "2095-07-12",
+  "age": 88,
+  "gender": "Male",
+  "civil_status": "Single",
+  "earth_address": "Colombo, Earth",
+  "qualification": "Astro Engineering",
+  "contact_no": "+94711234567",
+  "dependents": [
+    {
+      "dependent_id": "D001",
+      "name": "Nimal",
+      "dob": "2120-02-20",
+      "age": 5,
+      "gender": "Male",
+      "relationship": "Son"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c3"
+  },
+  "mc_id": "C002",
+  "first_name": "Maya",
+  "sir_name": "Fernando",
+  "dob": "2090-03-04",
+  "age": 35,
+  "gender": "Female",
+  "civil_status": "Married",
+  "earth_address": "Kandy, Earth",
+  "qualification": "Biologist",
+  "contact_no": "+94719876543",
+  "dependents": []
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c4"
+  },
+  "mc_id": "C003",
+  "first_name": "Ravi",
+  "sir_name": "Jayasinghe",
+  "dob": "2092-09-10",
+  "age": 33,
+  "gender": "Male",
+  "civil_status": "Married",
+  "earth_address": "Galle, Earth",
+  "qualification": "Medical Doctor",
+  "contact_no": "+94717778899",
+  "dependents": [
+    {
+      "dependent_id": "D002",
+      "name": "Sita",
+      "dob": "2118-05-15",
+      "age": 7,
+      "gender": "Female",
+      "relationship": "Daughter"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c5"
+  },
+  "mc_id": "C004",
+  "first_name": "Lina",
+  "sir_name": "Wijesinghe",
+  "dob": "2098-01-23",
+  "age": 25,
+  "gender": "Female",
+  "civil_status": "Single",
+  "earth_address": "Jaffna, Earth",
+  "qualification": "Botanist",
+  "contact_no": "+94714445555",
+  "dependents": []
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c6"
+  },
+  "mc_id": "C005",
+  "first_name": "Sameera",
+  "sir_name": "Abeywardena",
+  "dob": "2089-06-11",
+  "age": 36,
+  "gender": "Male",
+  "civil_status": "Married",
+  "earth_address": "Negombo, Earth",
+  "qualification": "Civil Engineer",
+  "contact_no": "+94713334444",
+  "dependents": [
+    {
+      "dependent_id": "D003",
+      "name": "Kavya",
+      "dob": "2122-08-10",
+      "age": 3,
+      "gender": "Female",
+      "relationship": "Daughter"
+    },
+    {
+      "dependent_id": "D004",
+      "name": "Ishan",
+      "dob": "2119-11-19",
+      "age": 6,
+      "gender": "Male",
+      "relationship": "Son"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c7"
+  },
+  "mc_id": "C006",
+  "first_name": "Anika",
+  "sir_name": "Silva",
+  "dob": "2093-02-14",
+  "age": 32,
+  "gender": "Female",
+  "civil_status": "Single",
+  "earth_address": "Matara, Earth",
+  "qualification": "Data Scientist",
+  "contact_no": "+94716667777",
+  "dependents": []
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c8"
+  },
+  "mc_id": "C007",
+  "first_name": "Dev",
+  "sir_name": "Ratnayake",
+  "dob": "2091-10-20",
+  "age": 34,
+  "gender": "Male",
+  "civil_status": "Married",
+  "earth_address": "Kurunegala, Earth",
+  "qualification": "Mechanical Engineer",
+  "contact_no": "+94712223333",
+  "dependents": [
+    {
+      "dependent_id": "D005",
+      "name": "Amal",
+      "dob": "2121-03-30",
+      "age": 4,
+      "gender": "Male",
+      "relationship": "Son"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4e91576fa68e38d08c9"
+  },
+  "mc_id": "C008",
+  "first_name": "Sahana",
+  "sir_name": "Kumari",
+  "dob": "2097-12-01",
+  "age": 26,
+  "gender": "Female",
+  "civil_status": "Single",
+  "earth_address": "Batticaloa, Earth",
+  "qualification": "Chemist",
+  "contact_no": "+94719998888",
+  "dependents": []
+},
+{
+  "_id": {
+    "$oid": "68c7b9111576fa68e38d08f0"
+  },
+  "mc_id": "C009",
+  "first_name": "Kusal",
+  "sir_name": "Mendis",
+  "dob": "2095-07-12",
+  "age": 68,
+  "gender": "Male",
+  "civil_status": "Single",
+  "earth_address": "Colombo, Earth",
+  "qualification": "Astro Engineering",
+  "contact_no": "+94711234567",
+  "dependents": [
+    {
+      "dependent_id": "D009",
+      "name": "Nimal",
+      "dob": "2120-02-20",
+      "age": 5,
+      "gender": "Male",
+      "relationship": "Son"
+    }
+  ]
+}]

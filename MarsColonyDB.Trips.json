@@ -1,0 +1,147 @@
+[{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08d7"
+  },
+  "trip_id": "T002",
+  "launch_date": "2126-01-10",
+  "return_date": "2126-06-01",
+  "pilot_id": "P002",
+  "jet": {
+    "jet_code": "J1002",
+    "jet_type": "E-Jet X7",
+    "weight": "35 tons",
+    "power_source": "Nuclear",
+    "passenger_seats": 120,
+    "nuclear_engine_power": "6GW"
+  },
+  "colonists": [
+    "C004",
+    "C005"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08d8"
+  },
+  "trip_id": "T003",
+  "launch_date": "2126-07-12",
+  "return_date": "2126-11-30",
+  "pilot_id": "P003",
+  "jet": {
+    "jet_code": "J1003",
+    "jet_type": "E-Jet X3",
+    "weight": "25 tons",
+    "power_source": "Fusion",
+    "passenger_seats": 80,
+    "nuclear_engine_power": "4GW"
+  },
+  "colonists": [
+    "C006",
+    "C007"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08d9"
+  },
+  "trip_id": "T004",
+  "launch_date": "2127-02-20",
+  "return_date": "2127-07-15",
+  "pilot_id": "P004",
+  "jet": {
+    "jet_code": "J1004",
+    "jet_type": "E-Jet XL",
+    "weight": "40 tons",
+    "power_source": "Nuclear",
+    "passenger_seats": 150,
+    "nuclear_engine_power": "8GW"
+  },
+  "colonists": [
+    "C008"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08da"
+  },
+  "trip_id": "T005",
+  "launch_date": "2127-09-01",
+  "return_date": "2128-01-20",
+  "pilot_id": "P005",
+  "jet": {
+    "jet_code": "J1005",
+    "jet_type": "E-Jet X9",
+    "weight": "33 tons",
+    "power_source": "Fusion",
+    "passenger_seats": 110,
+    "nuclear_engine_power": "7GW"
+  },
+  "colonists": [
+    "C002",
+    "C006"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08db"
+  },
+  "trip_id": "T006",
+  "launch_date": "2128-04-10",
+  "return_date": "2128-08-25",
+  "pilot_id": "P006",
+  "jet": {
+    "jet_code": "J1006",
+    "jet_type": "E-Jet X2",
+    "weight": "28 tons",
+    "power_source": "Nuclear",
+    "passenger_seats": 95,
+    "nuclear_engine_power": "5.5GW"
+  },
+  "colonists": [
+    "C003",
+    "C005",
+    "C007"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08dc"
+  },
+  "trip_id": "T007",
+  "launch_date": "2129-02-12",
+  "return_date": "2129-06-30",
+  "pilot_id": "P007",
+  "jet": {
+    "jet_code": "J1007",
+    "jet_type": "E-Jet X6",
+    "weight": "31 tons",
+    "power_source": "Fusion",
+    "passenger_seats": 105,
+    "nuclear_engine_power": "6.2GW"
+  },
+  "colonists": [
+    "C001",
+    "C004"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b50c1576fa68e38d08dd"
+  },
+  "trip_id": "T008",
+  "launch_date": "2129-09-05",
+  "return_date": "2130-01-10",
+  "pilot_id": "P008",
+  "jet": {
+    "jet_code": "J1008",
+    "jet_type": "E-Jet XS",
+    "weight": "27 tons",
+    "power_source": "Nuclear",
+    "passenger_seats": 85,
+    "nuclear_engine_power": "4.8GW"
+  },
+  "colonists": [
+    "C008",
+    "C002"
+  ]
+}]

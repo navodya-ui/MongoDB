@@ -1,0 +1,138 @@
+[{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08cc"
+  },
+  "pilot_id": "P001",
+  "name": "Sara Jayasinghe",
+  "rank": "Captain",
+  "space_hours": 1200,
+  "qualifications": [
+    {
+      "qual_id": "Q001",
+      "qual_name": "Advanced Space Navigation",
+      "description": "Certified to navigate interplanetary E-Jets"
+    },
+    {
+      "qual_id": "Q002",
+      "qual_name": "Nuclear Engine Control",
+      "description": "Qualified to operate nuclear powered jets"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08cd"
+  },
+  "pilot_id": "P002",
+  "name": "Dilan Perera",
+  "rank": "Commander",
+  "space_hours": 950,
+  "qualifications": [
+    {
+      "qual_id": "Q003",
+      "qual_name": "Docking Specialist",
+      "description": "Expert in space station docking maneuvers"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08ce"
+  },
+  "pilot_id": "P003",
+  "name": "Anjali Silva",
+  "rank": "Lieutenant",
+  "space_hours": 600,
+  "qualifications": [
+    {
+      "qual_id": "Q004",
+      "qual_name": "Zero-G Operations",
+      "description": "Trained in zero-gravity mission control"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08cf"
+  },
+  "pilot_id": "P004",
+  "name": "Kamal De Alwis",
+  "rank": "Captain",
+  "space_hours": 1450,
+  "qualifications": [
+    {
+      "qual_id": "Q005",
+      "qual_name": "Deep Space Navigation",
+      "description": "Specialist in long-range exploration missions"
+    },
+    {
+      "qual_id": "Q006",
+      "qual_name": "Crisis Management",
+      "description": "Handles in-flight emergencies"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08d0"
+  },
+  "pilot_id": "P005",
+  "name": "Nisha Fernando",
+  "rank": "Lieutenant",
+  "space_hours": 780,
+  "qualifications": [
+    {
+      "qual_id": "Q007",
+      "qual_name": "Astro Navigation",
+      "description": "Expert in celestial mapping"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08d1"
+  },
+  "pilot_id": "P006",
+  "name": "Ruwan Senanayake",
+  "rank": "Commander",
+  "space_hours": 1100,
+  "qualifications": [
+    {
+      "qual_id": "Q008",
+      "qual_name": "Advanced Flight Systems",
+      "description": "Trained on E-Jet latest navigation systems"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08d2"
+  },
+  "pilot_id": "P007",
+  "name": "Ishara Abeykoon",
+  "rank": "Captain",
+  "space_hours": 1320,
+  "qualifications": [
+    {
+      "qual_id": "Q009",
+      "qual_name": "Interstellar Diplomacy",
+      "description": "Handles missions involving alien contact"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c7b4fd1576fa68e38d08d3"
+  },
+  "pilot_id": "P008",
+  "name": "Tharindu Dias",
+  "rank": "Lieutenant",
+  "space_hours": 500,
+  "qualifications": [
+    {
+      "qual_id": "Q010",
+      "qual_name": "Emergency Evacuation",
+      "description": "Specialist in crew/passenger rescue operations"
+    }
+  ]
+}]
